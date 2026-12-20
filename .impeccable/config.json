@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "via-wa/index.html"
+        ],
+        "createdAt": "2026-12-20T04:10:09.692Z",
+        "reason": "Agent: user-provided reference image shows this eyebrow above the registration headline; preserve the requested visual match"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "via-wa/index.html"
+        ],
+        "createdAt": "2026-12-20T04:10:09.714Z",
+        "reason": "Agent: user-provided reference image specifies the peach and cream registration palette; preserve the requested visual match"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "via-email/index.html"
+        ],
+        "createdAt": "2026-12-20T04:58:06.639Z",
+        "reason": "Agent: user-provided reference image shows this eyebrow above the registration headline; preserve the requested visual match"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "via-email/index.html"
+        ],
+        "createdAt": "2026-12-20T04:58:06.660Z",
+        "reason": "Agent: user-provided reference image specifies the peach and cream registration palette; preserve the requested visual match"
+      }
+    ]
+  }
+}

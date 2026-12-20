@@ -1,0 +1,19 @@
+{
+  "name": "sahabat-tamara-notification-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Registration form and SMTP / Fonnte notification tests for Vercel",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.8"
+  },
+  "devDependencies": {
+    "vercel": "^69.4.0"
+  }
+}
